@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /profile
+Disallow: /goals
+Disallow: /tracker
+Disallow: /dashboard
+
+Sitemap: https://stride-tracker.netlify.app/sitemap.xml
